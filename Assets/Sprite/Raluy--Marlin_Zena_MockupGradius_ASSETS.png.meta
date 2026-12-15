@@ -1,0 +1,998 @@
+fileFormatVersion: 2
+guid: 4f609918662d7d04a8b9bb66f43a07e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6030535087729656630
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_0
+  - first:
+      213: -7829683672850586641
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_1
+  - first:
+      213: -8896986084322180593
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_2
+  - first:
+      213: 5470949448101392471
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_3
+  - first:
+      213: -4621678990395053064
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_4
+  - first:
+      213: 3663169180618627857
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_5
+  - first:
+      213: -8696022443823252983
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_6
+  - first:
+      213: -8662469749662219418
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_7
+  - first:
+      213: 1302503826295747024
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_8
+  - first:
+      213: -7802619405283129829
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_9
+  - first:
+      213: -3423695062279056383
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_10
+  - first:
+      213: -3471303386917604051
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_11
+  - first:
+      213: -9186734486916631113
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_12
+  - first:
+      213: -9191075411615009394
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_13
+  - first:
+      213: 7235533402856285562
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_14
+  - first:
+      213: 6923606481217661149
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_15
+  - first:
+      213: -6907633435929618835
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_16
+  - first:
+      213: 430482186441709099
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_17
+  - first:
+      213: -9159185155152059483
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_18
+  - first:
+      213: 8276123996894799831
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_19
+  - first:
+      213: -7716678626164121380
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_20
+  - first:
+      213: -2785301581163427020
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_21
+  - first:
+      213: 7825378199633787895
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_22
+  - first:
+      213: 3296684344720157696
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_23
+  - first:
+      213: -2047837811072183416
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_24
+  - first:
+      213: 7891672967494665908
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_25
+  - first:
+      213: -6566689379697463556
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_26
+  - first:
+      213: 2774228781069684394
+    second: Raluy--Marlin_Zena_MockupGradius_ASSETS_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633c7ad06b3c0b350800000000000000
+      internalID: 6030535087729656630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3a018de20675390800000000000000
+      internalID: -7829683672850586641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0202686b4e878480800000000000000
+      internalID: -8896986084322180593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750f3366987bceb40800000000000000
+      internalID: 5470949448101392471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbed97e17f7cdfb0800000000000000
+      internalID: -4621678990395053064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b9ee226f036d230800000000000000
+      internalID: 3663169180618627857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a371d29a5815780800000000000000
+      internalID: -8696022443823252983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66301dd88a9b8c780800000000000000
+      internalID: -8662469749662219418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1f1fc345c631210800000000000000
+      internalID: 1302503826295747024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16878eadf687b390800000000000000
+      internalID: -7802619405283129829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_10
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1041999fa779c70d0800000000000000
+      internalID: -3423695062279056383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d257a2b16f373dfc0800000000000000
+      internalID: -3471303386917604051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 175
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5f08558a9228080800000000000000
+      internalID: -9186734486916631113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 175
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e853cda0c9db27080800000000000000
+      internalID: -9191075411615009394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_14
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 175
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75e8bd5b47c96460800000000000000
+      internalID: 7235533402856285562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8229d6967951060800000000000000
+      internalID: 6923606481217661149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 143
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66ddccfcf72320a0800000000000000
+      internalID: -6907633435929618835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 143
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26ddfc844169f500800000000000000
+      internalID: 430482186441709099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 127
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3612bf0a904e080800000000000000
+      internalID: -9159185155152059483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 111
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d720082de2bad270800000000000000
+      internalID: 8276123996894799831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 111
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd063a99ca9d8e490800000000000000
+      internalID: -7716678626164121380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_21
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 95
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b8b6618fe9859d0800000000000000
+      internalID: -2785301581163427020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 95
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbf14e0304599c60800000000000000
+      internalID: 7825378199633787895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_23
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 63
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ce2a7e1fc20cd20800000000000000
+      internalID: 3296684344720157696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 63
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883dd695c5e9493e0800000000000000
+      internalID: -2047837811072183416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 47
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6821780cad48d60800000000000000
+      internalID: 7891672967494665908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 47
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe6dcc0dce6ed4a0800000000000000
+      internalID: -6566689379697463556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 47
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaec25db06a008620800000000000000
+      internalID: 2774228781069684394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_28
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 31
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60b17a3f15010f49b7ff879c3ade1d7
+      internalID: -1494131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 31
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0673d0a7db3e4e94eb82d8cb6aa8f39d
+      internalID: -345079811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 31
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2a778fbb8e277e4cb7e99eaee05ccef
+      internalID: -592261056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 31
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2ea0f11395e1347a2ab9229eceeaa8
+      internalID: 460972993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_32
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 15
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e9e5452994ca4428c55551cf2aaaca
+      internalID: 471055372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raluy--Marlin_Zena_MockupGradius_ASSETS_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 15
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a47afcd8b2f704fb2324583b1e6166
+      internalID: -212823330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59db80cc8ca0c1448bb071463f7af601
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_0: 6030535087729656630
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_1: -7829683672850586641
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_10: -3423695062279056383
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_11: -3471303386917604051
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_12: -9186734486916631113
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_13: -9191075411615009394
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_14: 7235533402856285562
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_15: 6923606481217661149
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_16: -6907633435929618835
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_17: 430482186441709099
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_18: -9159185155152059483
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_19: 8276123996894799831
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_2: -8896986084322180593
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_20: -7716678626164121380
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_21: -2785301581163427020
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_22: 7825378199633787895
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_23: 3296684344720157696
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_24: -2047837811072183416
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_25: 7891672967494665908
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_26: -6566689379697463556
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_27: 2774228781069684394
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_28: -1494131
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_29: -345079811
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_3: 5470949448101392471
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_30: -592261056
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_31: 460972993
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_32: 471055372
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_33: -212823330
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_4: -4621678990395053064
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_5: 3663169180618627857
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_6: -8696022443823252983
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_7: -8662469749662219418
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_8: 1302503826295747024
+      Raluy--Marlin_Zena_MockupGradius_ASSETS_9: -7802619405283129829
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
